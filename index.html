@@ -71,7 +71,7 @@ h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}ul{list-style:none}
 .open .q{font:200 clamp(21px,4.6vw,36px)/1.5 var(--k);animation:up 1.2s ease 4.3s backwards}
 @keyframes up{from{opacity:0;transform:translateY(16px)}}
 </style>
-<section class="open" data-bg="king"><p class="n">[빈 스퀘어의 폰]</p><h1><span class="gl foil" data-t="체크.">체크.</span></h1><p class="q">아, 농담이에요. 표정 봐.</p></section>
+<section class="open" data-bg="king"><p class="n">[빈 스퀘어의 폰]</p><h1><span class="gl foil" data-t="Abraxas">체크.</span></h1><p class="q">아, 농담이에요. 표정 봐.</p></section>
 
 <style>
 .hero{position:relative;overflow:hidden;background:linear-gradient(rgba(8,7,9,.88),#0c0b0d 30%)}
@@ -189,13 +189,13 @@ button{font:300 16px var(--k);color:inherit}
 
 <style>
 .fin{min-height:88vh;display:grid;align-content:end;text-align:center;padding:60px 22px 84px;background:linear-gradient(transparent 40%,rgba(8,7,9,.9))}
-.fin p{font:200 clamp(24px,5.6vw,50px)/1.5 var(--k)}.fin small{color:var(--soft);font-size:13px;margin-top:40px}
+.fin p{font:200 clamp(24px,5.6vw,50px)/1.5 var(--k)}.fin p .nw{white-space:nowrap}.fin p{text-wrap:balance}.fin .ei{margin-top:14px;font:italic 300 12px/1 var(--l);letter-spacing:.32em;opacity:.28}.fin small{color:var(--soft);font-size:13px;margin-top:40px}
 #mini{position:fixed;right:14px;bottom:-8px;z-index:8;width:58px;height:84px;border:0;background:none;padding:0;cursor:pointer;transition:transform .35s}
 #mini svg{width:100%;height:100%;fill:#0b0a0c;stroke:#fff;stroke-width:7;filter:drop-shadow(0 0 6px rgba(255,255,255,.45))}
 #mini:active,#mini:hover{transform:translateY(-9px)}
 #tk{position:fixed;right:22px;bottom:88px;z-index:8;max-width:70vw;padding:10px 16px;background:rgba(14,12,14,.95);border:1px solid #8f877e;border-radius:14px 14px 2px 14px;font:200 15px/1.6 var(--k);opacity:0;transition:opacity .3s;pointer-events:none}#tk.on{opacity:1}
 </style>
-<footer class="fin" data-bg="king"><p>[그러니까, 나만 안 건들면 되는데.]</p><small>외관 그림 : 지인 cm</small></footer>
+<footer class="fin" data-bg="king"><p><span class="nw">[그러니까,</span> <span class="nw">나만 안 건들면</span> <span class="nw">되는데.]</span></p><small>외관 그림 : 지인 cm</small><small class="ei" lang="de">Das Ei ist die Welt.</small></footer>
 <style>
 #mus{position:fixed;left:14px;bottom:16px;z-index:9;display:flex;align-items:center;gap:10px;min-height:48px;padding:5px 18px 5px 5px;border-radius:99px;border:1px solid #8f877e;background:rgba(14,12,14,.92);color:#fff;font:200 14px var(--k);cursor:pointer}
 #mus i{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle,#fff 0 9%,#a31420 10% 34%,transparent 35%),repeating-radial-gradient(circle,#161416 0 2px,#383338 2px 3px)}
@@ -226,7 +226,7 @@ A.onplay=A.onpause=ms;$('mus').onclick=()=>{A.paused?A.play().catch(()=>{$('mt')
 const EV=['click','touchend','keydown'],off=()=>EV.forEach(e=>removeEventListener(e,first,true)),first=e=>{if(e.target.closest?.('#mus')){off();return}if(e.target.closest?.('a'))return;A.play().then(off,()=>{})};
 EV.forEach(e=>addEventListener(e,first,{capture:true,passive:true}));A.play().then(off,()=>{});
 // 폰의 말
-const L=['체크.','아, 농담이에요.','표정 봐.','추워서 그래요.','그러니까, 나만 안 건들면 되는데.'];let n=0,tm;
+const L=['체크.','아, 농담이에요.','표정 봐.','추워서 그래요.','알은 깨라고 있는 거예요.','이마에 뭐 묻었냐고요? 아, 이거 표식이에요.','그러니까, 나만 안 건들면 되는데.'];let n=0,tm;
 $('mini').onclick=()=>{$('tk').textContent=L[n++%L.length];$('tk').classList.add('on');clearTimeout(tm);tm=setTimeout(()=>$('tk').classList.remove('on'),2200)};
 if(!still){
 const gs=[...document.querySelectorAll('.gl')];
